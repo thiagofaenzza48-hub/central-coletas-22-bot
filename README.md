@@ -1,0 +1,1 @@
+# central-coletas-22-bot
